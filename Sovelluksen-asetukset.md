@@ -1,4 +1,4 @@
-Sovellusasetukset
+# Sovellusasetukset
 Ohjelman asetuksia ei tallenneta ohjelmakoodiin, vaan ne löytyvät erillisestä asetustiedostosta settings.json. Ohjelmaan luodaan oma lomake (sivu), jonka kautta asetukset syötetään. Ne muutetaan ohjelmallisesti Python-sanakirjaksi:
 ![image](https://github.com/user-attachments/assets/6ccac50d-6f25-4034-98e4-2dfbe500a401)
 
@@ -10,7 +10,7 @@ Levylle kirjoittamisessa kannattaa hyödyntää with-rakennetta. Se huolehtii ti
 ![chrome_zPN0famfkc](https://github.com/user-attachments/assets/71da967e-9ff1-4091-ae3b-6265d263c26f)
 Komennolla json.loads() muunnetaan JSON-pohainen data takaisin Python-sanakirjaksi.
 
-Tiedostomoodit
+## Tiedostomoodit
 Kun tiedosto avataan, käyttöjärjestelmälle on kerrottava avataanko se lukutilaan vai kirjoitustilaan. Jos se avataan kirjoitustilaan, käyttöjärjestelmä lukitsee tiedoston muilta käyttäjiltä tai ohjelmilta. Kirjoitustilassa lukitusta ei tehdä, mutta myös lukuoperaation päätyttyä tiedosta kannattaa sulkea. Edellisissä esimerkeissä käytettiin with-rakennetta tiedoston automaattiseen sulkemiseen käsittelyn jälkeen. Avaaminen ja sulkeminen voidaan myös tehdä ilman rakennetta:
 ![chrome_w6WGxkjQTG](https://github.com/user-attachments/assets/d2545894-455b-4d16-bd8d-364d75c0076b)
 <html>
