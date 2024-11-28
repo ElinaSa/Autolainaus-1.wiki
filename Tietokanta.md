@@ -9,15 +9,15 @@ Tietokanta koostuu kahdesta pääkäsittestä `lainaaja`ja `auto`. Välittävän
 Sovelluksen tietokannaksi on ennalta valittu **PostgreSQL**, joka on valmiiksi asennettuna työasemissa. Hallinta tapahtuu **PG-Admin**-ohjelman avulla. 
 
 ```
-Installation Directory: C:\Program Files\PostgreSQL\17
-Server Installation Directory: C:\Program Files\PostgreSQL\17
-Data Directory: C:\Program Files\PostgreSQL\17\data
-Database Port: 5432
+Installation Directory: C:\Program Files\PostgreSQL\16
+Server Installation Directory: C:\Program Files\PostgreSQL\16
+Data Directory: C:\Program Files\PostgreSQL\16\data
+Database Port: 5433
 Database Superuser: postgres
 Operating System Account: NT AUTHORITY\NetworkService
-Database Service: postgresql-x64-17
-Command Line Tools Installation Directory: C:\Program Files\PostgreSQL\17
-pgAdmin4 Installation Directory: C:\Program Files\PostgreSQL\17\pgAdmin 4
-Stack Builder Installation Directory: C:\Program Files\PostgreSQL\17
+Database Service: postgresql-x64-16
+Command Line Tools Installation Directory: C:\Program Files\PostgreSQL\16
+pgAdmin4 Installation Directory: C:\Program Files\PostgreSQL\16\pgAdmin 4
+Stack Builder Installation Directory: C:\Program Files\PostgreSQL\16
 Installation Log: C:\Users\elina\AppData\Local\Temp\install-postgresql.log
 ```
