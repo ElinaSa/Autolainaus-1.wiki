@@ -1,5 +1,6 @@
 # Projektin alkutoimet
 Projektin aluksi luodaan repositorioon virtuaaliympäristö komennolla python -m venv venv. Ympäristö aktivoidaan venv\scripts-hakemistosta komennolla .\Activate.ps1. Aktivoinnin jälkeen varmistetaan, että käytetään venv:n python tulkkia. Sen varmistamiseksi voi luoda Python-tiedoston, jolloin tulkki ja sen versiotiedot näkyvät Visual Studio Coden tilarivillä.
+![image](https://github.com/user-attachments/assets/20623fd6-d9a1-4e22-a556-488f30255658)
 
 Virtuaaliympäristön luonnin jälkeen päivitetään pakettienhallintasovellus pip komennolla python -m pip install --upgrade pip
 
