@@ -24,3 +24,9 @@ Opettajan sovellus, joka mahdollistaa uusien opiskelijoiden ja autojen rekister�
 Lisäksi sovellukset käyttävät yhteisiä moduuleita, jotka ilmenevät seuraavasta taulukosta:
 ![image](https://github.com/user-attachments/assets/882c08e5-f676-48e7-a3c9-4b41d6afe15c)
 
+Moduulit on tallennettu kirjastoksi kansioon lendingModules. Jotta kansiota voi käyttää kirjastona sinne on luotava __init__.py-tiedosto.
+
+Tiedostojen väliset riippuvuudet ilmenevät seuraavasta kaaviosta:
+![image](https://github.com/user-attachments/assets/1fb9b1bb-71db-4b0d-807c-5a65ad7791cc)
+
+
