@@ -1,5 +1,5 @@
-Elementtien siirtäminen ja fokuksen palauttaminen
-Seuraavassa esimerkkikoodissa siirretään elementtejä ja tallennetaa tieto viimeeksi käytetystä lineEdit-elementistä. Kun se on tiedossa fokus voidaan palauttaa takaisin elementtiin, esim. painikkeen painamisen jälkeen:
+# Elementtien siirtäminen ja fokuksen palauttaminen
+Seuraavassa esimerkkikoodissa siirretään elementtejä ja tallennetaan tieto viimeeksi käytetystä lineEdit-elementistä. Kun se on tiedossa fokus voidaan palauttaa takaisin elementtiin, esim. painikkeen painamisen jälkeen:
 
 ![image](https://github.com/user-attachments/assets/349c4a68-d525-4d49-abbb-858b8c77e966)
 
