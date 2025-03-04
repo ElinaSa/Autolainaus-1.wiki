@@ -13,3 +13,14 @@ Avaa se uudelleen
 Tallenna ui-tiedosto QtDesignerissa uudelleen. Varmista, että tallennukansio on VSCodeessa projektin juurikansio.
 Kuittaa laajennuksen ilmoitusikkuna OK-painikkeella.
 Jos _ui.py-tiedostoa ei muodostu, sen voi myös tehdä komentoriviltä pyside6-uic tiedosto.ui  -o tiedosto_ui.py, jossa tiedosto on QtDesignerin käyttöliittymätiedoston nimi.
+
+# Sovelluksen moduulirakenne
+Ohjelmisto hyödyntää PostgreSQL-tietokantapalvelinta. Siinä on kaksi erillistä sovellusta:
+
+![image](https://github.com/user-attachments/assets/e7f589a3-5655-4512-b73c-cf0eef307119)
+
+Opiskelijan sovellus, joka mahdollistaa ainoastaa auton lainaamisen ja palauttamisen. Sen pääikkunan sisältö on määritelty tiedostossa user.ui. Python kielelle käännetty tiedosto on user_ui.py ja varsinainen ohjelmatiedosto user.py
+Opettajan sovellus, joka mahdollistaa uusien opiskelijoiden ja autojen rekisteröinnin. Pääikkuna on administrative.ui. Python kielelle käännetty tiedosto on administrative_ui.py ja varsinainen ohjelmatiedosto administrative.py
+Lisäksi sovellukset käyttävät yhteisiä moduuleita, jotka ilmenevät seuraavasta taulukosta:
+![image](https://github.com/user-attachments/assets/882c08e5-f676-48e7-a3c9-4b41d6afe15c)
+
