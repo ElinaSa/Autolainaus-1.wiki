@@ -28,7 +28,7 @@ Installation Log: C:\Users\elina\AppData\Local\Temp\install-postgresql.log
 ```
 > 💡 Jos SQL Power Architect -ohjelma hukkaa tietokanta-ajureita, poista `pl.ini`-tiedosto ja käynnistä ohjelma uudelleen. Tiedosto on käyttäjän profiilipolussa esim. `C:\Users\MikaVainio\pl.ini`. Polkumääritys löytyy ohjelman valikosta: `File - User Preferences - General`
 
-## Tietokannan palautus
+# Tietokannan palautus
 
 Tämänhetkisessä PGAdmin-sovelluksessa on virhe, jonka takia skriptiä, jolla tietokanta luodaan ei voi suorittaa. Myöskään tietokanan varmuuskopiota ei voi suoraan palauttaa. Tästä syytä tietokanta on luotava uudelleen graafisesta käyttöliittymästä käsin. Seuraavassa kuvassa on oikea asetukset:
 
@@ -149,7 +149,7 @@ INSERT INTO public.lainaaja (hetu, sahkoposti, etunimi, sukunimi, ryhma, ajokort
 INSERT INTO public.lainaaja (hetu, sahkoposti, etunimi, sukunimi, ryhma, ajokorttiluokka) VALUES ('150498-169A', '32323@edu.raseko.fi', 'Herman', 'Hoikka', 'Auto22', 'ABD');
 ```
 
-## Näkymät
+# Näkymät
 
 Näkymät ovat tietokantaan pysyvästi tallennettuja kyselyitä. Ne näkyvät psycopg2-kirjastolle samalla tavalla kuin taulutkin. Niistä voidaan lukea tarvittavat tiedot käyttöliittymään. Niiden avulla ei voi kuitenkaan tehdä suoraan tallennuksia tietokantaan. Seuraavat kyselyt tuottavat tiedot ajossa ja vapaana olevista autoista:
 
@@ -197,7 +197,7 @@ SELECT ajossa.rekisterinumero, merkki, malli, henkilomaara
 FROM public.ajossa INNER JOIN public.auto ON ajossa.rekisterinumero = auto.rekisterinumero; 
 ```
 
-### Liitostyypit
+## Liitostyypit
 
 Tauluja ja näkymiä voidaan liittää eri tavoin toisiinsa. Tietokantapalvelimesta riippuen käytettävissä on seuraavat liitokset:
 
@@ -219,7 +219,24 @@ Tulosjoukko näyttää seuraavalta:
 
 ![image](https://github.com/user-attachments/assets/3f9b129c-07b8-489d-96ae-62260cd11be5)
 
-### Joukko-oppi
+## Joukko-oppi
 
+Joukko-opilliset operaatiot**unioni (union), leikkaus (intersection) ja erotus (exception)** ovat käytettävissä suurimmassa osassa tietokantoja. Unionilla voi yhdistää kaksi tulosjoukkoa toisiinsa. Jos jokin alkio (tietue) esiintyy molemmissa, se tulee tulosjoukkoon vain kerran. Leikkauksessa taas nähdään, mitä yhteisiä alkoita (rivejä) kahdessa joukossa on. Erotuksessa ensimmäisestä joukosta poistetaan jälkimmäisen joukon alkiot.
 
+```
+-- Joukko-opillinen ratkaisu: kahden joukon erotus
+
+-- Joukko 1 kaikkien autojen rekisterinumerot
+SELECT rekisterinumero
+	FROM public.auto
+
+-- Erotus operaatio
+EXCEPT
+
+-- Joukko 2 ajossa olevien autojen rekisterinumerot
+SELECT rekisterinumero
+	FROM public.lainaus
+	WHERE palautus IS NULL;
+```
+Edellisessä koodissa luodaan vapaina olevien rekisterinumeroiden joukko näkymää varten.
 
