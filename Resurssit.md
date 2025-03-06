@@ -14,3 +14,6 @@ Resurssitiedosto kannattaa sijoittaa projektin juurihakemistoon. Kuville voi mä
 
 Tämän jälkeen resurssitiedostosta voi valita kuvia ja kuvakkeita käyttöliittymän elementeille:
 
+![image](https://github.com/user-attachments/assets/034e4a0b-8afa-432d-b3c4-c9ef3e7891a6)
+
+
