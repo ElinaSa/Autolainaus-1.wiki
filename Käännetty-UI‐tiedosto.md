@@ -6,7 +6,7 @@ QtDesigner tuottaa **XML** (eXtensible Markup Language) tiedostoja, joissa on oh
 
 Komentorivityökalun lisäksi uusin QtDesigner mahdollistaa Python-koodin kopioimisen suoraan käyttöliittymän `Forms`-valikosta: `Form - View Python Code...`. Käännös voidaan myös automatisoida Visual Studio Coden Qt for Python -laajennuksen avulla, joka myös lisää joitakin Qt:n ominaisuuksia intellisenseen.
 
-⚠️ VS Coden päivitysten jälkeen laajennus ei vältämättä toimi ilman editorin ja uudelleen käynnistämistä. Laajennus avaa seuraavan ikkun käynnistyttyään.
+> ⚠️ VS Coden päivitysten jälkeen laajennus ei vältämättä toimi ilman editorin ja uudelleen käynnistämistä. Laajennus avaa seuraavan ikkun käynnistyttyään.
 
 ![image](https://github.com/user-attachments/assets/81958eb0-7b4e-4b93-9a3c-647a3dda27d5)
 
